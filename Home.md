@@ -1,1 +1,2 @@
-Welcome to the comanda3Lab5 wiki!
+Добро пожаловать на наш проект!
+[](https://pixabay.com/images/id-593341/)
